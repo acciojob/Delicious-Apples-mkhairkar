@@ -1,1 +1,124 @@
 /* your code here */
+/* Base Styling & Background */
+body {
+    background-color: #00d98b; /* Vibrant green background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Layout Container */
+.product {
+    display: flex;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    max-width: 900px;
+    align-items: stretch;
+}
+
+/* --- Product Photo Section --- */
+.product__photo {
+    position: relative;
+    left: -70px; /* Creative margin manipulation for the 'pop-out' effect */
+}
+
+.photo-container {
+    padding: 20px;
+    background-color: #a3e635; /* Product detail background */
+    border-radius: 15px;
+    box-shadow: 5px 10px 30px rgba(0,0,0,0.1);
+}
+
+.photo-main img {
+    width: 350px;
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.3));
+    object-fit: contain;
+}
+
+.photo-album ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding: 15px 0 0 0;
+}
+
+.photo-album ul li img {
+    width: 55px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+}
+
+/* --- Product Info Section --- */
+.product__info {
+    padding: 20px 0;
+}
+
+.title h1 {
+    margin-bottom: 0;
+    color: #333;
+}
+
+.title span {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+/* Highlighted Price */
+.price {
+    margin: 25px 0;
+    color: #ff4d4d;
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+/* Varieties & Benefits Text */
+.variant h3, .description h3 {
+    font-size: 0.75rem;
+    color: #666;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.variant ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.variant img {
+    width: 35px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.variant img:hover {
+    transform: scale(1.2);
+}
+
+.description ul {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* Add to Cart Option */
+.buy--btn {
+    margin-top: 30px;
+    padding: 15px 45px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(255, 77, 77, 0.4);
+}
